@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Airport Operations Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#16a34a", // green
+            "background-light": "#f3f4f6", // gray-100
+            "background-dark": "#111827", // gray-900
+          },
+          fontFamily: {
+            display: ["Inter", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem", // 8px
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 300,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-300">
+<div class="flex h-screen">
+<aside class="w-16 flex flex-col items-center p-4 bg-gray-100 dark:bg-gray-800 border-r border-gray-200 dark:border-gray-700">
+<div class="mb-8">
+<span class="material-symbols-outlined text-3xl text-primary">flight_takeoff</span>
+</div>
+<nav class="flex flex-col items-center space-y-6 flex-grow">
+<a class="p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+</a>
+<a class="p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined">analytics</span>
+</a>
+<a class="p-2 rounded-lg text-white bg-primary dark:bg-primary" href="#">
+<span class="material-symbols-outlined">history</span>
+</a>
+<a class="p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+</a>
+</nav>
+<div class="mt-auto">
+<a class="p-2 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined">settings</span>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-6 grid grid-cols-4 grid-rows-1 gap-6">
+<div class="col-span-1 bg-gray-50 dark:bg-gray-800 p-6 rounded-lg flex flex-col">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-xl font-semibold text-gray-900 dark:text-white">Events</h2>
+<span class="text-sm text-gray-500 dark:text-gray-400">4 found</span>
+</div>
+<div class="space-y-4">
+<div class="bg-primary/20 dark:bg-primary/20 border border-primary p-4 rounded-lg cursor-pointer">
+<div class="flex justify-between items-start">
+<div>
+<div class="flex items-center space-x-2">
+<span class="h-2.5 w-2.5 bg-red-500 rounded-full"></span>
+<h3 class="font-semibold text-gray-900 dark:text-white">Emergency</h3>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-1">JBU567 - Aircraft deviation</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">7/8/2025</p>
+</div>
+<span class="text-sm text-gray-500 dark:text-gray-400">2:26</span>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900/50 p-4 rounded-lg">
+<div class="flex justify-between items-start">
+<div>
+<div class="flex items-center space-x-2">
+<span class="h-2.5 w-2.5 bg-yellow-500 rounded-full"></span>
+<h3 class="font-semibold text-gray-900 dark:text-white flex items-center">Go-Around <span class="material-symbols-outlined text-primary text-sm ml-1">check_circle</span></h3>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-1">JBU567 - Unstable approach</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">7/8/2025</p>
+</div>
+<span class="text-sm text-gray-500 dark:text-gray-400">2:08</span>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900/50 p-4 rounded-lg">
+<div class="flex justify-between items-start">
+<div>
+<div class="flex items-center space-x-2">
+<span class="h-2.5 w-2.5 bg-blue-500 rounded-full"></span>
+<h3 class="font-semibold text-gray-900 dark:text-white">Frequency Change</h3>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-1">AAL221 - Unauthorized change</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">7/5/2025</p>
+</div>
+<span class="text-sm text-gray-500 dark:text-gray-400">0:45</span>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900/50 p-4 rounded-lg">
+<div class="flex justify-between items-start">
+<div>
+<div class="flex items-center space-x-2">
+<span class="h-2.5 w-2.5 bg-yellow-500 rounded-full"></span>
+<h3 class="font-semibold text-gray-900 dark:text-white">Runway Incursion</h3>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-300 mt-1">SWA1880 - Crossed hold short</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">7/5/2025</p>
+</div>
+<span class="text-sm text-gray-500 dark:text-gray-400">1:12</span>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-2 flex flex-col gap-6">
+<div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg flex-grow flex flex-col">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-xl font-semibold text-gray-900 dark:text-white">Audio Playback</h2>
+<div class="flex items-center space-x-2">
+<span class="h-2 w-2 bg-red-500 rounded-full animate-pulse"></span>
+<span class="text-sm text-red-500 font-medium">Live Radio</span>
+</div>
+</div>
+<div class="flex-grow flex items-center justify-center">
+</div>
+<div class="mt-auto">
+<div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-1.5 mb-2">
+<div class="bg-primary h-1.5 rounded-full" style="width: 45%"></div>
+</div>
+<div class="flex justify-between text-xs text-gray-500 dark:text-gray-400">
+<span>1:02</span>
+<span>2:26</span>
+</div>
+<div class="flex justify-center items-center space-x-8 mt-4">
+<button class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white">
+<span class="material-symbols-outlined text-3xl">replay_10</span>
+</button>
+<button class="w-16 h-16 flex items-center justify-center bg-primary text-white rounded-full shadow-lg hover:bg-green-700">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</button>
+<button class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white">
+<span class="material-symbols-outlined text-3xl">forward_10</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg flex flex-col">
+<h2 class="text-xl font-semibold mb-4 text-gray-900 dark:text-white">Radio Transcription</h2>
+<div class="font-mono text-sm space-y-2 text-gray-600 dark:text-gray-300 overflow-y-auto pr-2">
+<p><span class="text-gray-400 dark:text-gray-500">[02s]</span> <span class="text-blue-400 dark:text-blue-300">TWR:</span> <span class="text-primary font-semibold">JBU567</span>, contact tower.</p>
+<p><span class="text-gray-400 dark:text-gray-500">[08s]</span> <span class="text-primary">JBU567:</span> Roger tower.</p>
+<p><span class="text-gray-400 dark:text-gray-500">[15s]</span> <span class="text-blue-400 dark:text-blue-300">TWR:</span> <span class="text-primary font-semibold">SWA1880</span>, hold short Runway 1R.</p>
+<p><span class="text-gray-400 dark:text-gray-500">[21s]</span> <span class="text-primary">SWA1880:</span> Holding short 1R, SWA1880.</p>
+<p><span class="text-gray-400 dark:text-gray-500">[29s]</span> <span class="text-blue-400 dark:text-blue-300">TWR:</span> <span class="text-primary font-semibold">AAL221</span>, monitor ground on 121.9.</p>
+<p><span class="text-gray-400 dark:text-gray-500">[35s]</span> <span class="text-primary">AAL221:</span> Ground 121.9, AAL221.</p>
+<p><span class="text-gray-400 dark:text-gray-500">[42s]</span> <span class="text-blue-400 dark:text-blue-300">TWR:</span> DAL980, winds 330 at 8, Runway 1R, cleared for takeoff.</p>
+<p><span class="text-gray-400 dark:text-gray-500">[48s]</span> <span class="text-primary">DAL9S0:</span> Cleared for takeoff 1R, DAL990.</p>
+<p><span class="text-gray-400 dark:text-gray-500">[55s]</span> <span class="text-blue-400 dark:text-blue-300">TWR:</span> All aircraft, be advised, pyrotechnics reported east of...</p>
+</div>
+</div>
+</div>
+<div class="col-span-1 bg-gray-50 dark:bg-gray-800 p-6 rounded-lg flex flex-col">
+<h2 class="text-xl font-semibold mb-6 text-gray-900 dark:text-white">Event Details</h2>
+<div class="mb-6">
+<h3 class="text-lg font-semibold mb-3 text-gray-900 dark:text-white">Aircraft</h3>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+<span class="text-gray-500 dark:text-gray-400">Callsign:</span>
+<span class="text-gray-800 dark:text-gray-200 font-medium">JBU567</span>
+<span class="text-gray-500 dark:text-gray-400">Registration:</span>
+<span class="text-gray-800 dark:text-gray-200 font-medium">NS34JB</span>
+<span class="text-gray-500 dark:text-gray-400">Type:</span>
+<span class="text-gray-800 dark:text-gray-200 font-medium">A320</span>
+<span class="text-gray-500 dark:text-gray-400">Operator:</span>
+<span class="text-gray-800 dark:text-gray-200 font-medium">JetBlue</span>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-lg font-semibold mb-3 text-gray-900 dark:text-white">Event</h3>
+<div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+<span class="text-gray-500 dark:text-gray-400">Type:</span>
+<span class="text-gray-800 dark:text-gray-200 font-medium">Emergency</span>
+<span class="text-gray-500 dark:text-gray-400">Duration:</span>
+<span class="text-gray-800 dark:text-gray-200 font-medium">2:26</span>
+<span class="text-gray-500 dark:text-gray-400">Runway:</span>
+<span class="text-gray-800 dark:text-gray-200 font-medium">1R</span>
+<span class="text-gray-500 dark:text-gray-400">Status:</span>
+<span class="text-green-500 dark:text-green-400 font-medium">Resolved</span>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="text-lg font-semibold mb-3 text-gray-900 dark:text-white">Tags</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-red-500/20 text-red-700 dark:text-red-300 text-xs font-semibold px-2.5 py-1 rounded-full">EMERGENCY</span>
+<span class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 text-xs font-semibold px-2.5 py-1 rounded-full">1R</span>
+<span class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 text-xs font-semibold px-2.5 py-1 rounded-full">CTAF</span>
+</div>
+</div>
+<div class="mt-auto">
+<h3 class="text-lg font-semibold mb-3 text-gray-900 dark:text-white">Actions</h3>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 w-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-semibold py-2 px-4 rounded-lg text-sm">
+<span class="material-symbols-outlined text-base">content_copy</span>
+              Copy Details
+            </button>
+<button class="flex items-center justify-center gap-2 w-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-semibold py-2 px-4 rounded-lg text-sm">
+<span class="material-symbols-outlined text-base">upload_file</span>
+              Export Report
+            </button>
+<button class="flex items-center justify-center gap-2 w-full bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-semibold py-2 px-4 rounded-lg text-sm col-span-2">
+<span class="material-symbols-outlined text-base">play_circle</span>
+              Playback
+            </button>
+<button class="flex items-center justify-center gap-2 w-full bg-primary hover:bg-green-700 text-white font-semibold py-2 px-4 rounded-lg text-sm col-span-2">
+<span class="material-symbols-outlined text-base">podcasts</span>
+              Dispatch
+            </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
