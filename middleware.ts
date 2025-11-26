@@ -24,5 +24,5 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/', '/login', '/history', '/analytics', '/leaderboard', '/settings']
+  matcher: ['/', '/login', '/history', '/analytics', '/incident', '/statistics', '/settings']
 }

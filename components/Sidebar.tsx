@@ -6,7 +6,8 @@ import {
   LayoutGrid,
   BarChart3,
   History,
-  Trophy,
+  AlertTriangle,
+  BarChart2,
   Settings,
   PlaneTakeoff
 } from 'lucide-react'
@@ -15,7 +16,8 @@ const navigationItems = [
   { icon: LayoutGrid, href: '/', label: 'Dashboard' },
   { icon: BarChart3, href: '/analytics', label: 'Analytics' },
   { icon: History, href: '/history', label: 'History' },
-  { icon: Trophy, href: '/leaderboard', label: 'Leaderboard' },
+  { icon: AlertTriangle, href: '/incident', label: 'Incident' },
+  { icon: BarChart2, href: '/statistics', label: 'Statistics' },
 ]
 
 export default function Sidebar() {
